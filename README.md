@@ -9,8 +9,9 @@ This application answers that question. By combining **Organisation for Economic
 ## Interactive Walkthrough & Visuals
 
 ### Live Dashboard Demo
-<video src="assets/demo_walkthrough.webm" controls width="100%"></video>
+[demo_walkthrough.webm](https://github.com/user-attachments/assets/5b1a57b8-a0ab-42d0-b1dc-fa42fd267c27)
 
+### Executive Summary & KPI Overview
 ![Executive Summary and KPI Strip](assets/dashboard.png)
 
 ### Nominal Growth vs. Real Buying Power
